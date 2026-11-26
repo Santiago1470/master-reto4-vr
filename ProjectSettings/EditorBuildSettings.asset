@@ -19,6 +19,8 @@ EditorBuildSettings:
       type: 2}
     Unity.XR.WindowsMR.Settings: {fileID: 11400000, guid: b33d3783d8180fd4b96a5fe992a50b7a,
       type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f,
+      type: 2}
     com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 631aeb8697ab232439e802e11e132ce8,
       type: 2}
     com.unity.xr.openxr.settings4: {fileID: 11400000, guid: 50d292dc3b2be6442814df407b1e5a90,
