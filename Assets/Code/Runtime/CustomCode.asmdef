@@ -13,7 +13,8 @@
         "GUID:fe685ec1767f73d42b749ea8045bfe43",
         "GUID:4523cdcf649dbf94c9aa3c7c2387e1ee",
         "GUID:3b570a5146f9d4f0fa107ed4559471a3",
-        "GUID:6055be8ebefd69e48b49212b09b47b2f"
+        "GUID:6055be8ebefd69e48b49212b09b47b2f",
+        "UnityEngine.UI"
     ],
     "includePlatforms": [],
     "excludePlatforms": [],
